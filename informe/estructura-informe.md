@@ -8,4 +8,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 4. **Recomendación final**
 
 ## Entrega
-Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+Subí a esta carpeta **únicamente** el archivo C:\Users\Usuario\Downloads\sintesis_turismo_mercosur.docx
